@@ -1,4 +1,4 @@
-![Cover](./docs/docs/public/rin-logo.png)
+!
 
 English | [简体中文](./README_zh_CN.md)
 
